@@ -1,0 +1,8 @@
+.env
+*.log
+/vendor/
+.DS_Store
+Thumbs.db
+/assets/images/products/*.jpg
+/assets/images/products/*.png
+/assets/images/products/*.webp
